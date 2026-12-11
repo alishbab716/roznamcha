@@ -12,8 +12,16 @@ Entry 1 is required this week. Step 8 of the handout tells you what to do.
 
 ### Entry 1: two solutions, compared
 
-- **The prompt (or a summary of it):**
-- **What the AI produced:**
-- **What was wrong or missing, and how I found it:**
-- **What I changed:**
-- **One thing I learned:**
+- - **The prompt (or a summary of it):** I asked AI for two ways to open the add entry screen in TODO 6.
+- **What the AI produced:** Solution 1 was Navigator.push with MaterialPageRoute. Solution 2 was a named route with onGenerateRoute.
+- **What was wrong or missing, and how I found it:** Solution 2 needed extra setup in main.dart, which we do not have. I found it by checking main.dart.
+- **What I changed:** I kept Solution 1 because it is simple and works with our code, and I did not use Solution 2.
+- **One thing I learned:** For a small app, direct Navigator.push is easier than setting up named routes.
+
+### Entry 2: the save button in TODO 7
+
+- *The prompt (or a summary of it):* I asked why my _save code showed a red line under Entry(.
+- *What the AI produced:* It told me to open entry.dart and check the real field names.
+- *What was wrong or missing, and how I found it:* I used text: but the model uses body:. I found it by opening entry.dart.
+- *What I changed:* I changed text: to body: and _textController to _bodyController.
+- *One thing I learned:* I should always check the model file for the exact field names before using them.
