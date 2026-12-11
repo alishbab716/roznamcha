@@ -49,7 +49,7 @@ There are 52 tests in nine files. On the untouched starter, 31 pass and 21 fail.
 
 ## My screenshot
 
-![The home screen with my entries on my phone](screenshot.png)
+<img src="screenshot-1.png" width="300" />
 
 Replace this picture with your own. Add one entry of your own in the app, take a screenshot of the home screen with that entry at the top of the list on your phone, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
 
@@ -59,4 +59,5 @@ From this week, AI may write code with you (AI Level 2), and you keep a log of h
 
 ## Next weeks
 
-Keep this repo. Each handout tells you how to add that week's starter files to it, the same way.
+Keep this repo. Each handout tells you how to add that week's starter files to it, the s
+
