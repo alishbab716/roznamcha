@@ -61,4 +61,3 @@ From this week, AI may write code with you (AI Level 2), and you keep a log of h
 
 Keep this repo. Each handout tells you how to add that week's starter files to it, the s
 
-![alt text](screenshot.png)
