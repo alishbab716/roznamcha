@@ -43,18 +43,22 @@ class _AddEntryScreenState extends State<AddEntryScreen> {
 
   /// Runs when the user taps Save.
   void _save() {
-  if (_formKey.currentState!.validate()) {
-    widget.onSave(
-      Entry(
-        title: _titleController.text.trim(),
-        body: _bodyController.text.trim(),
-        date: DateTime.now(),
-        mood: _mood,
-      ),
-    );
-    Navigator.pop(context);
+    // Two jobs, in this order: report, then close. `widget.onSave` hands
+    // the new entry to whoever opened this screen, and `Navigator.pop` takes
+    // this screen off the stack.
+    if (_formKey.currentState!.validate()) {
+      widget.onSave(
+        Entry(
+          title: _titleController.text.trim(),
+          body: _bodyController.text.trim(),
+          date: DateTime.now(),
+          mood: _mood,
+        ),
+      );
+      Navigator.pop(context);
+    }
   }
-}
+
   /// One mood the user can pick. The chip for the picked mood is filled.
   Widget _moodChip(Mood mood) {
     return ChoiceChip(

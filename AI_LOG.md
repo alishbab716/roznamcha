@@ -25,3 +25,12 @@ Entry 1 is required this week. Step 8 of the handout tells you what to do.
 - *What was wrong or missing, and how I found it:* I used text: but the model uses body:. I found it by opening entry.dart.
 - *What I changed:* I changed text: to body: and _textController to _bodyController.
 - *One thing I learned:* I should always check the model file for the exact field names before using them.
+
+## Week 6
+
+### Entry 1: the switch in TODO 6
+- **What I asked:** How to write the switch expression in TODO 6 that turns each DioExceptionType into a message.
+- **What AI gave me:** A switch with one case for connectionError, one shared case for connectionTimeout and receiveTimeout, one for badResponse showing the status code, and a default case.
+- **What I kept:** The whole switch, including the status code in the badResponse message.
+- **What I changed or rejected:** Nothing in the code, I only fixed the indentation with the formatter.
+- **How I checked it:** I ran flutter test test/weather_api_test.dart and flutter analyze, and both passed.
